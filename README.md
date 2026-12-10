@@ -1,6 +1,12 @@
 # Lakewood, OH Regular City Council Meeting & Agenda Tracker (Local MVP)
 
+[![Offline Tests](https://github.com/hasid111/public-meeting-tracker/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hasid111/public-meeting-tracker/actions/workflows/ci.yml)
+
 A lightweight, pure Python standard-library local tracker that monitors official **Lakewood, Ohio regular City Council meetings** and detects newly posted or revised agenda PDFs—including **same-URL PDF replacements**—with durable SQLite provenance and version history.
+
+![Animated terminal demo of lakewood_tracker detecting a baseline, a same-URL PDF agenda revision with text diff and binary-only change, a newly posted agenda, and a quiet unchanged run](docs/agenda-revision-demo.gif)
+
+*Demo caption: The CLI output shown above is generated from synthetic offline fixtures (`fixtures/offline_demo/`), not live City of Lakewood records.*
 
 ## Quickstart
 
