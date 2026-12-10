@@ -145,3 +145,7 @@ To inspect the persistent database at any time:
 ```bash
 python3 -m lakewood_tracker status --db data/lakewood_meetings.db
 ```
+
+## License
+
+The tracker is released under the [MIT License](LICENSE). This license does not apply to City of Lakewood agendas or other third-party materials the tracker retrieves or links to.
